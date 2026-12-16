@@ -20,7 +20,7 @@ A simple and beautiful blog system built with PHP and MySQL.
 
 ### 1. Clone the project
 ```bash
-git clone [repository-url]
+git clone https://github.com/maybeerfan/Weblog.git
 cd weblog
 ```
 
